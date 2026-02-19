@@ -1,0 +1,19 @@
+Little-Tea_Assiatant
+├───data
+│   ├───cache
+│   │   ├───History
+│   │   └───GeneratedCode.py
+│   ├───images
+│   ├───prompts
+│   │   ├───.untranslated #dev 0.1 .txt
+│   │   ├───.untranslated #dev 0.2 .txt
+│   │   ├───Code Model.txt
+│   │   ├───LLM Model.txt
+│   │   └───VL Model.txt
+│   ├───settings.ini
+│   └───tree.txt
+├───logs
+├───instruction.md
+├───main.py
+├───readme.txt
+└───requipments.dat
