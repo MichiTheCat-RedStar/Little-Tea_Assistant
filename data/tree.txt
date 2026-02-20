@@ -7,6 +7,7 @@ Little-Tea_Assiatant
 │   ├───prompts
 │   │   ├───.untranslated #dev 0.1 .txt
 │   │   ├───.untranslated #dev 0.2 .txt
+│   │   ├───.untranslated #dev 0.3 .txt
 │   │   ├───Code Model.txt
 │   │   ├───LLM Model.txt
 │   │   └───VL Model.txt
